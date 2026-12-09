@@ -1,0 +1,2 @@
+# StudiIslam
+STAI AL-MANNAN
